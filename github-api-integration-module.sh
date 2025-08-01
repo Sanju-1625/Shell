@@ -9,6 +9,7 @@
 # Usage:
 #   Please provide your github token and rest api to the script as input
 #
+#  thjdskdsak
 #
 ################################
 
@@ -45,4 +46,6 @@ else
     done
 fi
 
-cat $TMPFILE
+cat $TMPFILear
+clear
+
